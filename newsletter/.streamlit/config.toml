@@ -1,0 +1,10 @@
+# Light "publication" theme — amber accent (4th distinct color; light, no serif)
+[theme]
+base = "light"
+primaryColor = "#D97706"
+backgroundColor = "#F4F2EC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2F3437"
+
+[server]
+headless = true

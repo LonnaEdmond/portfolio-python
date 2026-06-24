@@ -1,0 +1,10 @@
+# Light "blueprint" theme — steel-blue accent (light mode, plain sans; per Lonna: never dark, never serif)
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F4F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2733"
+
+[server]
+headless = true

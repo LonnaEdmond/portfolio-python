@@ -1,0 +1,10 @@
+# Light "industrial" theme — violet accent (distinct from #1 green, #2 blue; light, no serif)
+[theme]
+base = "light"
+primaryColor = "#7C3AED"
+backgroundColor = "#F7F5EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F1F1F"
+
+[server]
+headless = true
