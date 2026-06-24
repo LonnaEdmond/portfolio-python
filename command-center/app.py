@@ -240,6 +240,9 @@ header[data-testid="stHeader"]{display:none;}
 .block-container{max-width:1680px; padding:1rem 3rem 3rem;}
 html, body, [class*="css"]{font-family:'Inter',sans-serif; color:var(--color-text);
   -webkit-font-smoothing:antialiased; font-size:15px;}
+/* Force readable dark text regardless of the viewer's light/dark system theme */
+.stApp{color-scheme:light;}
+.stApp, [data-testid="stMarkdownContainer"]{color:var(--color-text);}
 
 /* Tabs styled like the original tab bar */
 .stTabs [data-baseweb="tab-list"]{gap:2px; border-bottom:1px solid var(--color-border);}

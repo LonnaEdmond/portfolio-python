@@ -1,0 +1,13 @@
+# Repo-root theme lock. Streamlit Community Cloud runs each app from the repo root,
+# so it reads THIS file. Pinning base="light" stops dark-mode systems from getting
+# light default text on the apps' forced-light backgrounds (which made text vanish).
+# Each app still re-skins itself via injected CSS; this just fixes the base theme.
+[theme]
+base = "light"
+primaryColor = "#7C3AED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#1F2937"
+
+[server]
+headless = true

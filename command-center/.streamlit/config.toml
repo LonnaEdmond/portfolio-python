@@ -1,0 +1,11 @@
+# Light theme lock (green accent). Without this, dark-mode systems render the
+# default text light and it disappears on the light dashboard background.
+[theme]
+base = "light"
+primaryColor = "#10BE66"
+backgroundColor = "#F1F3F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#222222"
+
+[server]
+headless = true
