@@ -1,0 +1,10 @@
+# Light mobile theme — teal accent (5th distinct color; light, no serif)
+[theme]
+base = "light"
+primaryColor = "#0D9488"
+backgroundColor = "#EAEFEE"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A2421"
+
+[server]
+headless = true
