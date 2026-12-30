@@ -1,6 +1,8 @@
 # 1099 Clock-In & Invoicing — Python (Streamlit)
 
-A Python rewrite that mirrors the live 1099 contractor clock-in app. Two sides:
+This Streamlit demo preserves the workflow of a contractor app I retired after the team adopted QuickBooks Time. [Read the implementation decision](https://www.lonnaedmond.com/work/contractor-clock-in).
+
+## Two views of the workflow
 
 - **Field Portal** — a contractor picks a job, clocks in, and clocks out (with an
   optional $50/day per-diem claim). The week's hours total live.
