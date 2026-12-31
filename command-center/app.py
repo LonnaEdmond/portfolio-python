@@ -66,7 +66,7 @@ L10_ISSUES = [
     "ERP migration testing failures in AR module",
 ]
 L10_TODOS = [
-    ("Review Brewer change order", "JH"),
+    ("Review Lakeview change order", "JH"),
     ("Approve QA process update", "DH"),
     ("Finalize Q3 hiring plan", "SM"),
     ("Execute master service agmt", "JH"),

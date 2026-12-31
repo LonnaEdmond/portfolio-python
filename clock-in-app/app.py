@@ -1,13 +1,13 @@
 """
 1099 Clock-In & Invoicing (demo) for CEDARLINE CONTRACTING.
-Python / Streamlit rebuild matching the LIVE sunbelt-1099-clock-in-app layout.
+Python / Streamlit rebuild matching the clock-in app layout.
 
 What changed & why: rebuilt to mirror the REAL app — a contractor Field Portal
 (clock in/out) + an Admin side (dashboard, contractors, jobs, time review, and a
 weekly invoice run with real overtime/per-diem math). Per Lonna: LIGHT mode, plain
 industrial fonts (Barlow Condensed + DM Sans), a VIOLET accent (distinct from the
 green #1 and blue #2 demos), a fictional company (Cedarline Contracting), and the
-repo's own synthetic dataset (no real Sunbelt data / Google Sheet). The clock math,
+repo's own synthetic dataset (no real company data / Google Sheet). The clock math,
 invoice generation and dashboard stats are real Python. Built 2026-06-23.
 """
 

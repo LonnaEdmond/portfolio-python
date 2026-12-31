@@ -4,6 +4,8 @@
 
 I rebuilt five everyday workflows in Python and Streamlit so you can try the decisions behind each one. The apps use fictional companies and synthetic records. Their calculations run against the sample inputs.
 
+I built this with AI-assisted coding.
+
 | App | Try it | Project background |
 | --- | --- | --- |
 | [Operations dashboard](command-center/) | Compare job health, schedules and fleet activity across eight views. | [Replacing a daily status meeting](https://www.lonnaedmond.com/work/operations-dashboard) |

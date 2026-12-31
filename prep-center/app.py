@@ -6,7 +6,7 @@ What changed & why: rebuilt to mirror the REAL two-screen app (Dashboard of WIP
 jobs -> Job workspace with material setup, a working truck calculator, weather,
 blockers and final-review sign-off). Per Lonna: LIGHT mode, plain industrial font
 (DM Sans + Barlow Condensed, no serif), a steel-BLUE "blueprint" scheme instead of
-green, a fictional company (Meridian Civil), and invented non-Sunbelt jobs/vendors.
+green, a fictional company (Meridian Civil), and invented jobs/vendors.
 The truck calculator and the readiness verdict are real Python computation; the
 "Draft" / "Find haulers" actions are canned (no live AI/sends). Built 2026-06-23.
 """
